@@ -1,0 +1,6 @@
+{
+  "name": "Gestión de Asistencia y Tardanzas",
+  "description": "Sistema para verificación, justificación de llegadas tarde, estadísticas por departamento y generación de reportes mensuales exportables a Excel y PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
